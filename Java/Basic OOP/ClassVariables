@@ -1,0 +1,22 @@
+class main
+{
+    public static int factorial(int n)
+    {
+        int result = 1;
+        for (int i=1; i<=n ; i++)
+        {
+            result *= i;
+        }
+        return result;
+    }
+}
+
+public class ClassVariables
+{
+    public static void main(String[] args)
+    {
+        main ob1 = new main();
+        int result = ob1.factorial(5);
+        System.out.println("The factorial of 5 is: " + result);
+    }
+}
